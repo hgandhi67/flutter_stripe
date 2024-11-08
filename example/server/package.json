@@ -4,9 +4,9 @@
   "description": "A basic typescript app starter for newbies in 2019.",
   "main": "index.js",
   "scripts": {
-    "build": "rimraf ./build && tsc",
-    "start:dev": "nodemon",
-    "start": "npm run build && node build/index.js",
+    "build": "node init && rimraf ./build && tsc",
+    "start:dev": "node init && nodemon",
+    "start": "node init && npm run build && node build/index.js",
     "lint": "eslint . --ext .ts",
     "prettier-format": "run-script-os",
     "prettier-format:win32": "prettier --config .prettierrc \"./src/**/*.ts\" --write",
